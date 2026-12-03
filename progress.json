@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:41:22.680Z",
+  "generated_at": "2026-12-03T22:03:12.419Z",
   "items": {
     "intuition:math-or-memory": {
       "kind": "intuition",
@@ -13,6 +13,17 @@
       "last_pushed_at": "2026-12-03T21:41:17.592Z",
       "language": "python",
       "lines": 8
+    },
+    "math:62": {
+      "kind": "math",
+      "id": "62",
+      "title": "Bytes in the KV Cache (MHA, GQA, MQA, MLA)",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/62",
+      "path": "math/0062-bytes-in-the-kv-cache-mha-gqa-mqa-mla",
+      "first_solved_at": "2026-12-03T22:03:11.614Z",
+      "last_pushed_at": "2026-12-03T22:03:11.614Z"
     }
   }
 }
