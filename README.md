@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 2 problems · 0 labs · 2 math · 6 intuition
+**11** solved · 2 problems · 0 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Bytes in the KV Cache (MHA, GQA, MQA, MLA)](https://www.deep-ml.com/math-problems/62) | easy | 2026-12-03 | [solution](math/0062-bytes-in-the-kv-cache-mha-gqa-mqa-mla) |
+| [Inverse and Rank](https://www.deep-ml.com/math-problems/12) | medium | 2026-12-04 | [solution](math/0012-inverse-and-rank) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-12-04 | [solution](math/0010-matrix-multiplication) |
 
 ## Intuition
