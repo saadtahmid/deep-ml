@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 0 problems · 0 labs · 1 math · 2 intuition
+**4** solved · 0 problems · 0 labs · 1 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [As the crow flies](https://www.deep-ml.com/intuition/as-the-crow-flies) | easy | 2026-12-04 | [solution](intuition/as-the-crow-flies-as-the-crow-flies) |
 | [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-03 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
+| [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-04 | [solution](intuition/match-score-match-score) |
 
 ---
 
